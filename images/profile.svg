@@ -1,0 +1,20 @@
+<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12293F"/>
+      <stop offset="100%" stop-color="#0B1F33"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="120" cy="120" r="120" fill="url(#bg)"/>
+
+  <!-- subtle code-bracket motif, referencing full-stack/backend identity -->
+  <text x="34" y="150" font-family="'JetBrains Mono', 'Courier New', monospace"
+        font-size="46" font-weight="600" fill="#F5A623" opacity="0.5">&lt;</text>
+  <text x="176" y="150" font-family="'JetBrains Mono', 'Courier New', monospace"
+        font-size="46" font-weight="600" fill="#F5A623" opacity="0.5">/&gt;</text>
+
+  <!-- monogram -->
+  <text x="120" y="140" font-family="'Space Grotesk', 'Droid Sans', sans-serif"
+        font-size="72" font-weight="700" fill="#FFFFFF" text-anchor="middle">DH</text>
+</svg>
