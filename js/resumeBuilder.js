@@ -1,6 +1,6 @@
 var formattedName = HTMLheaderName.replace("%data%","Diego Arturo Hernández Fuentes");
 var formattedRole = HTMLheaderRole.replace("%data%","Backend & AI Software Developer");
-$('#header').prepend(formattedRole).prepend(formattedName);
+$('#header').prepend(formattedName);
 
 var skills = ["python","fastapi","celery","mongodb","aws","ai engineering"];
 
@@ -30,7 +30,10 @@ bio.display=function(){
 bio.display();
 
 var formattedImg = HTMLbioPic.replace('%data%', bio.bioPic);
-$('#header').append(formattedImg);
+$('.flex-box-header').prepend(formattedImg);
+$('.flex-box-header h1').append(formattedRole);
+var images = `<div class='flex-box'>${awsCertifiedCloudPractitioner}${awsCloudQuestCloudPractitioner}</div>`;
+$('#header').append(images);
 var formattedMsg =  HTMLWelcomeMsg.replace('%data%', bio.welcomeMessage);
 $('#header').append(formattedMsg);
 

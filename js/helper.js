@@ -9,8 +9,8 @@ Cameron Pittman
 /*
 These are HTML strings. resumeBuilder.js replaces the %data% placeholder text you see in them.
 */
-var HTMLheaderName = '<h1 id="name">%data%</h1>';
-var HTMLheaderRole = '<span>%data%</span><hr/>';
+var HTMLheaderName = '<div class="flex-box-header"><h1 id="name">%data%</h1></div>';
+var HTMLheaderRole = '<small>%data%</small><hr/>';
 
 var HTMLcontactGeneric = '<li class="flex-item"><span class="light-blue-50-text">%contact%</span><span class="white-text">%data%</span></li>';
 var HTMLmobile = '<li class="flex-item"><i class="fa-solid fa-mobile fa-4x" style="color: #9FB4C9;"></i><span class="white-text">%data%</span></li>';
@@ -51,7 +51,8 @@ var HTMLonlineTitle = '<a href="#">%data%';
 var HTMLonlineSchool = ' - %data%</a>';
 var HTMLonlineDates = '<div class="date-text">%data%</div>';
 var HTMLonlineURL = '<br><a href="#">%data%</a>';
-
+var awsCertifiedCloudPractitioner = "<div data-iframe-width='150' data-iframe-height='270' data-share-badge-id='053f5c7e-7d84-4ecb-962f-138b228a2aff' data-share-badge-host='https://www.credly.com'></div><script type='text/javascript' async src='//cdn.credly.com/assets/utilities/embed.js'></script>";
+var awsCloudQuestCloudPractitioner = "<div data-iframe-width='150' data-iframe-height='270' data-share-badge-id='dd428e72-1f96-465a-b7cd-2fcb09e10ee7' data-share-badge-host='https://www.credly.com'></div><script type='text/javascript' async src='//cdn.credly.com/assets/utilities/embed.js'></script>"
 
 /*
 Hooks the Internationalize button up to inName(), defined in resumeBuilder.js.
